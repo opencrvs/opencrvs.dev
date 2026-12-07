@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>We're hiring: Security-minded Software Developer</title>
+    <title>We're hiring: Full-stack TypeScript Developer (Application Security)</title>
     <meta
       name="description"
-      content="Job description: Security-minded Software Developer, Full Stack TypeScript, at OpenCRVS. Remote, 11-month contract, starting 11 January 2027."
+      content="Job description: Full-stack TypeScript Developer (Application Security) at OpenCRVS. Remote, 11-month contract, starting 11 January 2027."
     />
-    <meta name="date" content="2026-11-13" />
+    <meta name="date" content="2026-12-07" />
     <meta name="category" content="job" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Security-minded Software Developer – OpenCRVS" />
+    <meta property="og:title" content="Full-stack TypeScript Developer (Application Security) – OpenCRVS" />
     <meta
       property="og:description"
       content="Help governments give every person a legal identity from birth, using open-source software built as a Digital Public Good."
@@ -183,6 +183,10 @@
       .apply h2 {
         margin-top: 0;
       }
+      .apply ol {
+        margin: 8px 0 0;
+        padding-left: 1.25em;
+      }
       .apply ul {
         margin-bottom: 24px;
       }
@@ -235,9 +239,9 @@
     <main>
       <header class="hero">
         <p class="eyebrow">Job description</p>
-        <h1>Security-minded Software Developer</h1>
+        <h1>Full-stack TypeScript Developer</h1>
         <p class="facts">
-          <span class="f">Full Stack TypeScript</span> <span class="sep">·</span> <span class="f">Remote</span>
+          <span class="f">Application security</span> <span class="sep">·</span> <span class="f">Remote</span>
           <span class="sep">·</span> <span class="f">11-month contract</span>
         </p>
         <p class="tagline">
@@ -250,7 +254,7 @@
         <h2 id="glance">At a glance</h2>
         <dl class="glance">
           <dt>Role</dt>
-          <dd>Security-minded Software Developer, Full Stack TypeScript</dd>
+          <dd>Full-stack TypeScript Developer (Application Security)</dd>
           <dt>Contract</dt>
           <dd>Independent contractor, 11 months with the possibility of extension</dd>
           <dt>Hours</dt>
@@ -299,7 +303,7 @@
           in.
         </p>
         <p>
-          As a Security-minded Software Developer, you will build OpenCRVS features with our core team, and you will be the
+          In this role, you will build OpenCRVS features with our core team, and you will be the
           developer who makes sure they are secure. You will write well-tested TypeScript across the stack, review pull
           requests with a security eye, own security findings from triage to release, and help the rest of the team make security part of every
           stage of development. You will work alongside our CTO, Technical Architect, DevOps team and core developers.
@@ -327,16 +331,16 @@
             <h3>Build security in</h3>
             <ul>
               <li>Design and build authentication, authorisation, audit logging and the handling of personal data.</li>
-              <li>Threat model new features and integrations before they are built, and turn the findings into tickets.</li>
+              <li>Write a threat model for each new feature or integration before the team builds it, and turn the findings into tickets.</li>
               <li>Add security testing and dependency scanning to our CI pipelines with GitHub Actions.</li>
             </ul>
           </div>
           <div class="card">
             <h3>Own security findings</h3>
             <ul>
-              <li>Triage and prioritise security findings and vulnerability reports from the countries we work with, penetration testers, automated scanners and dependency alerts.</li>
+              <li>Triage Dependabot and CodeQL alerts, penetration test results and vulnerability reports from the countries we work with, and decide which ones matter.</li>
               <li>Fix the issues yourself and take each one through our whole development process, from ticket to code review, testing and release, with support from other developers.</li>
-              <li>Review pull requests and designs for security issues, and prepare hotfix releases and GitHub Security Advisories for supported OpenCRVS versions.</li>
+              <li>Review pull requests and designs for security issues. Publish GitHub Security Advisories and CVEs for OpenCRVS packages, and prepare hotfix releases for supported versions.</li>
             </ul>
           </div>
           <div class="card">
@@ -354,8 +358,8 @@
           <li>Daily stand-up with the whole team</li>
           <li>Feature development, bug fixing and pair programming</li>
           <li>Code reviews, with a focus on security, authentication and personal data</li>
-          <li>Triaging and fixing dependency alerts, scanner results and vulnerability reports</li>
-          <li>Threat modelling and design discussions for new features and integrations</li>
+          <li>Triaging and fixing Dependabot and CodeQL alerts and vulnerability reports</li>
+          <li>Writing threat models and joining design discussions for new features and integrations</li>
           <li>Working with our DevOps team on secure deployments</li>
           <li>Occasional international travel to partner countries, typically up to 2 trips per year, one to two weeks each.</li>
         </ul>
@@ -365,36 +369,35 @@
         <p class="eyebrow">Experience and skills</p>
         <h2 id="bring">What you will bring</h2>
 
-        <h3>Experience</h3>
+        <h3>Required experience</h3>
         <ul>
-          <li><strong>5+ years</strong> as a software developer working in TypeScript, building and running production systems</li>
-          <li>Building systems that hold sensitive personal data (PII), for example in government, health, banking or digital identity</li>
-          <li>Finding and fixing security issues in your own and others' code, through code review, testing or vulnerability reports</li>
-          <li>Designing and building authentication and authorisation for web applications and APIs</li>
-          <li>A good understanding of data protection principles and regulations (for example GDPR), and how they apply to system design</li>
+          <li><strong>5+ years</strong> as a TypeScript developer, with at least <strong>3 years of backend work in Node.js</strong></li>
+          <li>
+            You have found and fixed real vulnerabilities in production code: from code review, a scanner, a penetration test
+            or a bug report
+          </li>
+          <li>
+            You have designed authentication or authorisation for an API, such as OAuth 2.0 / OpenID Connect flows or a model
+            of scopes and roles. Using a library or building login screens does not count
+          </li>
+          <li>You have written a threat model, or done a security review of a design, for a system that holds personal data</li>
         </ul>
 
         <h3>Essential skills</h3>
         <ul>
-          <li>Expert-level knowledge in <strong>Node.js, React and TypeScript</strong>, writing well-tested code</li>
-          <li>How web applications work from the browser to the database, and the typical security layers at each level</li>
-          <li>Common attack vectors and vulnerability classes, such as the <strong>OWASP Top 10</strong> and <strong>OWASP API Security Top 10</strong>, and how to prevent them in code</li>
-          <li>Authentication and authorisation with <strong>OAuth 2.0</strong>, <strong>OpenID Connect</strong> and <strong>JWT</strong>, and the design of roles and scopes</li>
-          <li>Encryption of data in transit and at rest, and secrets management</li>
+          <li><strong>Node.js</strong> and <strong>TypeScript</strong> on the backend, plus enough <strong>React</strong> to work across the stack, writing well-tested code</li>
+          <li>Preventing common vulnerability classes, such as the OWASP Top 10, in the code you write and review</li>
           <li><strong>PostgreSQL</strong>, including access control and audit logging</li>
-          <li><strong>Supply chain security</strong>: dependency scanning and secure CI/CD with <strong>GitHub Actions</strong></li>
-          <li>E2E testing &amp; unit testing, including tests for security controls</li>
-          <li><strong>Docker</strong> and <strong>Kubernetes</strong></li>
-          <li>Strong fundamentals in computer science, data structures and secure software design</li>
+          <li>Secure CI/CD and dependency management with <strong>GitHub Actions</strong></li>
         </ul>
+        <p>We test these in the application questions and the technical interview, not by keywords in your CV.</p>
 
         <h3>Nice to have</h3>
         <ul>
-          <li>Threat modelling with methods such as STRIDE</li>
-          <li>Kubernetes and container security: pod security, network policies, image scanning and hardening</li>
+          <li><strong>Docker</strong> and <strong>Kubernetes</strong>, including container security: pod security, network policies, image scanning and hardening</li>
           <li>Elasticsearch</li>
           <li>Security certifications such as OSCP, CSSLP or GIAC</li>
-          <li>Penetration testing or bug bounty experience, or published advisories and CVEs</li>
+          <li>Penetration testing or bug bounty experience, or advisories and CVEs you have published</li>
           <li>Security frameworks and standards such as OWASP ASVS, ISO 27001 or CIS Benchmarks</li>
           <li>AI-assisted development, for example using Claude Code</li>
           <li>Experience with government or public sector systems, digital public infrastructure or national ID systems</li>
@@ -410,6 +413,15 @@
           <li>Proactive: you reach for pair programming, refactoring and fixes before someone asks you to</li>
           <li>Discreet and trustworthy with sensitive data and undisclosed vulnerabilities</li>
           <li>Curious, empathetic and comfortable in a distributed, international, fully remote team</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="notfor">
+        <h2 id="notfor">This role is not for you if…</h2>
+        <ul>
+          <li>Your security experience is mainly JWT login, role-based screens, or knowledge of the OWASP list</li>
+          <li>Most of your work is frontend, or your main backend language is not TypeScript</li>
+          <li>You want to do audits or penetration tests only, and not write product code</li>
         </ul>
       </section>
 
@@ -469,17 +481,28 @@
       <section class="apply panel" aria-labelledby="apply">
         <h2 id="apply">How to apply</h2>
         <p>
-          Email <a href="mailto:team@opencrvs.org">team@opencrvs.org</a> with the subject line "Security-minded Software
-          Developer – [Your name]" and include:
+          Email <a href="mailto:team@opencrvs.org">team@opencrvs.org</a> with the subject line "Full-stack TypeScript Developer (Application Security) –
+          [Your name]" and include:
         </p>
         <ul>
           <li>Your CV</li>
           <li>Your GitHub profile, plus links to any open-source or security work you are proud of, for example code, advisories, CVEs, talks or write-ups</li>
           <li>Your day rate expectation and earliest start date</li>
+          <li>
+            Short answers, about 150 words each, to these two questions:
+            <ol>
+              <li>
+                Describe one security issue that you found and fixed: what it was, how you found it, how you fixed it, and
+                how you made sure that it did not come back.
+              </li>
+              <li>Describe one authentication or authorisation design that you made, and one trade-off that you had to accept.</li>
+            </ol>
+          </li>
         </ul>
+        <p>We only consider applications that answer both questions. We will talk about your answers in the introductory call.</p>
         <a
           class="button"
-          href="mailto:team@opencrvs.org?subject=Security-minded%20Software%20Developer%20%E2%80%93%20%5BYour%20name%5D"
+          href="mailto:team@opencrvs.org?subject=Full-stack%20TypeScript%20Developer%20(Application%20Security)%20%E2%80%93%20%5BYour%20name%5D"
           >Email team@opencrvs.org</a
         >
       </section>
@@ -518,7 +541,7 @@
     <footer class="site-footer">
       <div class="inner">
         <a href="https://www.opencrvs.org/"><img src="/brand/opencrvs-logo-white.svg" alt="OpenCRVS" width="152" height="49" /></a>
-        <span>Security-minded Software Developer job description · Civil registration for everyone</span>
+        <span>Full-stack TypeScript Developer (Application Security) job description · Civil registration for everyone</span>
       </div>
     </footer>
   </body>
